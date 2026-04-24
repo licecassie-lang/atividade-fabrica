@@ -1,0 +1,16 @@
+name: Workflow da Fábrica
+
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  processo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar código
+        uses: actions/checkout@v3
+
+      - name: Executar
+        run: echo "Funcionando!"
